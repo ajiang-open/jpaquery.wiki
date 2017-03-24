@@ -270,7 +270,7 @@ User modelUser =  jpaQuery.from(User.class);
 VUser vUser = new VUser();
 vUser.setName("小明");
 vUser.setAge(11);
-// 通过值对象构造查询条件，其中值对象里的同名字段将与model对象里的同名对象进行like条件映射
+// 通过值对象构造查询条件，其中值对象里的同名字段将与model对象里的同名字段进行like条件映射
 Examples.create().toJpaQuery(jpaQuery, vUser, modelUser);
 ```
 翻译后的JPQL：
