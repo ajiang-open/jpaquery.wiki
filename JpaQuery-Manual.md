@@ -59,10 +59,7 @@ and.get(XXXX).like(XXXX);
 # 参数非空才匹配模式（省略if判断）
 ```java
 jpaQuery.where(modelUser.getUserName()).equalIfExists(a);//当a有值时才加入此条件
-```
-或者
-```java
-and.get(modelUser.getUserName()).likeIfExists(a);//当a有值时才加入此条件
+jpaQuery.where(modelUser.getNickName()).likeIfExists(b);//当b有值时才加入此条件
 ```
 # 关联实体字段查询
 ```java
