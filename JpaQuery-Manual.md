@@ -263,6 +263,8 @@ public class VUser{
     int age;
     //getter/setter...
 }
+// 新建查询器
+JpaQuery jpaQuery = Querys.newJpaQuery();
 User modelUser =  jpaQuery.from(User.class);
 // 新建一个普通值对象
 VUser vUser = new VUser();
