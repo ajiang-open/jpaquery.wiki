@@ -256,6 +256,25 @@ jpaQuery.having(modelUser.getId()).count().greatThan(20);
 ```sql
 having count(user.id) > 20
 ```
+# Example查询
+```java
+public class VUser{
+    String name;
+    int age;
+    //getter/setter...
+}
+User modelUser =  jpaQuery.from(User.class);
+// 新建一个普通值对象
+VUser vUser = new VUser();
+vUser.setName("小明");
+vUser.setAge(11);
+// 通过值对象构造查询条件，其中值对象里的同名字段将与model对象里的同名对象进行like条件映射
+Examples.create().toJpaQuery(jpaQuery, vUser, modelUser);
+```
+翻译后的JPQL：
+```sql
+from User where name like '小明' and age = 11
+```
 # JPQL扩展
 在where中加入一段纯JPQL，无限扩展JPQL构造能力
 ```java
