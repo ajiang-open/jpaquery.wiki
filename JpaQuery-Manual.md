@@ -1,6 +1,6 @@
 # 集成方法
 
-## 添加相关Maven仓库
+## 添加Maven仓库
 ```xml
 <repository>
     <id>Sonatype Public</id>
