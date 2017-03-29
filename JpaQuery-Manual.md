@@ -121,6 +121,14 @@ User user = (User)rowObject[0];
 Company company = (Company)rowObject[1];
 ```
 # 限定结果集
+查询唯一记录：
+```java
+JpaQuery jpaQuery = Querys.newJpaQuery();
+// 指定要查询的实体类型
+User modelUser =  jpaQuery.from(User.class);
+// 具体查询条件......
+User user = jpaQuery.one(em);// 如果有多行记录符合条件，则会抛出不满足唯一性异常
+```
 查询前5行记录：
 ```java
 JpaQuery jpaQuery = Querys.newJpaQuery();
