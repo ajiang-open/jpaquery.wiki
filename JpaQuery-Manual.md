@@ -3,35 +3,35 @@
 ## 添加相关Maven仓库
 ```xml
 <repository>
-			<id>Sonatype Public</id>
-			<url>https://oss.sonatype.org/content/groups/public</url>
-			<releases>
-				<enabled>true</enabled>
-			</releases>
-			<snapshots>
-				<enabled>true</enabled>
-			</snapshots>
-		</repository>
-		<repository>
-			<id>Sonatype Staging</id>
-			<url>https://oss.sonatype.org/content/groups/staging</url>
-			<releases>
-				<enabled>true</enabled>
-			</releases>
-			<snapshots>
-				<enabled>true</enabled>
-			</snapshots>
-		</repository>
+    <id>Sonatype Public</id>
+    <url>https://oss.sonatype.org/content/groups/public</url>
+    <releases>
+        <enabled>true</enabled>
+    </releases>
+    <snapshots>
+        <enabled>true</enabled>
+    </snapshots>
+</repository>
+<repository>
+    <id>Sonatype Staging</id>
+    <url>https://oss.sonatype.org/content/groups/staging</url>
+    <releases>
+        <enabled>true</enabled>
+    </releases>
+    <snapshots>
+        <enabled>true</enabled>
+    </snapshots>
+</repository>
 ```
 
 ## 添加对应的库
 
 ```xml
-      <dependency>
-        <groupId>com.jpaquery</groupId>
-        <artifactId>jpaquery</artifactId>
-        <version>0.0.5-SNAPSHOT</version>
-      </dependency>
+<dependency>
+    <groupId>com.jpaquery</groupId>
+    <artifactId>jpaquery</artifactId>
+    <version>0.0.5-SNAPSHOT</version>
+</dependency>
 ```
 
 # 新建Query对象
