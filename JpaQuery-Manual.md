@@ -30,7 +30,7 @@
 <dependency>
     <groupId>com.jpaquery</groupId>
     <artifactId>jpaquery</artifactId>
-    <version>0.0.6-SNAPSHOT</version>
+    <version>0.0.8-SNAPSHOT</version>
 </dependency>
 ```
 
