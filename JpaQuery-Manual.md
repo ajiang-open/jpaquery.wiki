@@ -1,36 +1,12 @@
 # 集成方法
 
-## 添加Maven仓库
-```xml
-<repository>
-    <id>Sonatype Public</id>
-    <url>https://oss.sonatype.org/content/groups/public</url>
-    <releases>
-        <enabled>true</enabled>
-    </releases>
-    <snapshots>
-        <enabled>true</enabled>
-    </snapshots>
-</repository>
-<repository>
-    <id>Sonatype Staging</id>
-    <url>https://oss.sonatype.org/content/groups/staging</url>
-    <releases>
-        <enabled>true</enabled>
-    </releases>
-    <snapshots>
-        <enabled>true</enabled>
-    </snapshots>
-</repository>
-```
-
-## 添加对应的库
+## Maven集成
 
 ```xml
 <dependency>
     <groupId>com.jpaquery</groupId>
     <artifactId>jpaquery</artifactId>
-    <version>0.0.8-SNAPSHOT</version>
+    <version>0.19</version>
 </dependency>
 ```
 
