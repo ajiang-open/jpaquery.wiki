@@ -10,6 +10,14 @@
 </dependency>
 ```
 
+## Gradle集成
+
+```groovy
+dependencies {
+    compile "com.jpaquery:jpaquery:1.0.0"
+}
+```
+
 # 从Lambda表达式开始
 ```java
 Querys.query(query -> {
