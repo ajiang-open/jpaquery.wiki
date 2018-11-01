@@ -310,7 +310,7 @@ VUser vUser = new VUser();
 vUser.setName("小明");
 vUser.setAge(11);
 // 通过值对象构造查询条件，其中值对象里的同名字段将与model对象里的同名字段进行like条件映射
-Examples.create().toquery(query, vUser, modelUser);
+Examples.create().toQuery(query, vUser, modelUser);
 ```
 翻译后的JPQL：
 ```sql
