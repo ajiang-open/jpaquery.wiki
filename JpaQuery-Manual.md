@@ -21,15 +21,9 @@ dependencies {
 # 从Lambda表达式开始
 ```java
 Querys.query(query -> {
-    Student modelStudent = query.from(Student.class);
-    query.select(modelStudent.getClazz());
-    query.join(modelStudent.getTeachers().get(0).getClazzs()).left(modelClazz -> {
-        query.where(modelClazz.getName()).equal("aaa");
-    });
-    query.where(modelStudent.getName()).likeAllIfExist("张三");
-    query.where(modelStudent.getName()).likeAll(modelStudent.getClazz().getName());
-    logger.info(query.toQueryContent().toString());
-    return null;
+    //TODO 编写查询代码
+    //以List返回数据
+    return query.list(entityManager);
 });
 ```
 # 指定要查询的实体类
