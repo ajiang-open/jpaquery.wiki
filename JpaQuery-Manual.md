@@ -6,7 +6,7 @@
 <dependency>
     <groupId>com.jpaquery</groupId>
     <artifactId>jpaquery</artifactId>
-    <version>1.0.0</version>
+    <version>1.1</version>
 </dependency>
 ```
 
@@ -14,7 +14,7 @@
 
 ```groovy
 dependencies {
-    compile "com.jpaquery:jpaquery:1.0.0"
+    compile "com.jpaquery:jpaquery:1.1"
 }
 ```
 
@@ -45,9 +45,10 @@ query.where(modelUser.getAge()).greatEqual(30);
 ```
 # Or查询
 ```java
-Or or = query.where().or();
-or.get(XXXX).equal(XXXX);
-or.get(XXXX).like(XXXX);
+query.where().or(or->{
+    or.get(XXXX).equal(XXXX);
+    or.get(XXXX).like(XXXX);
+});
 ```
 翻译之后的JPQL是：
 ```sql
@@ -56,9 +57,11 @@ or.get(XXXX).like(XXXX);
 # And和Or嵌套
 类似于Or，And也可以单独抽出来，如下：
 ```java
-And and = query.where().and();
-and.get(XXXX).equal(XXXX);
-and.get(XXXX).like(XXXX);
+query.where().and(and->{
+    and.get(XXXX).equal(XXXX);
+    and.get(XXXX).like(XXXX);
+});
+
 ```
 翻译之后的JPQL是：
 ```sql
@@ -66,14 +69,15 @@ and.get(XXXX).like(XXXX);
 ```
 同时，Or里面也可以And，如：
 ```java
-Or or = query.where().or();
-or.get(XXXX).equal(XXXX);
-…,
-or.get(XXXX).like(XXXX);
-
-And and = or.and();
-and.get(XXXX).equal(XXXX);
-and.get(XXXX).like(XXXX);
+query.where().or(or->{
+    or.get(XXXX).equal(XXXX);
+    …,
+    or.get(XXXX).like(XXXX);
+    or.and(and->{
+        and.get(XXXX).equal(XXXX);
+        and.get(XXXX).like(XXXX);
+    });
+});
 ```
 翻译之后的JPQL是：
 ```sql
