@@ -6,7 +6,7 @@
 <dependency>
     <groupId>com.jpaquery</groupId>
     <artifactId>jpaquery</artifactId>
-    <version>1.1.1</version>
+    <version>1.1.2</version>
 </dependency>
 ```
 
@@ -14,7 +14,7 @@
 
 ```groovy
 dependencies {
-    compile "com.jpaquery:jpaquery:1.1.1"
+    compile "com.jpaquery:jpaquery:1.1.2"
 }
 ```
 
