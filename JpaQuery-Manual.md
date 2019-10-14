@@ -168,8 +168,8 @@ List<User> users = query.top(em,5);
 ```java
 // 指定要查询的实体类型
 User modelUser =  query.from(User.class);
-// 查询第一页数据（页数从0开始），每页10条记录
-Page<User> userPage = query.page(em,0,10);
+// 查询第一页数据（页数从1开始），每页10条记录
+Page<User> userPage = query.page(em,PageRequest.of(1,10));
 ```
 # 查询Select子句
 以上例子中，都没有提及当我只查询一个字段或者几个字段，以及聚合函数用法等等，这里举几个例子。
