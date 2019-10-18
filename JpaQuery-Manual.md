@@ -6,7 +6,7 @@
 <dependency>
     <groupId>com.jpaquery</groupId>
     <artifactId>jpaquery</artifactId>
-    <version>1.1.2</version>
+    <version>1.1.3</version>
 </dependency>
 ```
 
@@ -14,7 +14,7 @@
 
 ```groovy
 dependencies {
-    compile "com.jpaquery:jpaquery:1.1.2"
+    compile "com.jpaquery:jpaquery:1.1.3"
 }
 ```
 
@@ -140,6 +140,9 @@ List<User> users = (List<User>)query.list(em);
 // 指定要查询的实体类型
 User modelUser =  query.from(User.class);
 Company modelCompany = query.from(Company.class);
+// 明确指定返回结果实体，Hibernate的BUG导致如果不指定的话乱序
+query.select(modelUser);
+query.select(modelCompany);
 // 执行查询操作，返回一个List
 List<Object[]> objs = (List<Object[]>)query.list(em);
 // List中的每一条记录是一个数组
